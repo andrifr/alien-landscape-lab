@@ -1,0 +1,17 @@
+{
+  "name": "alien-landscape-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Procedural alien landscape generated on the GPU with raw WebGPU + WGSL",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.60",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

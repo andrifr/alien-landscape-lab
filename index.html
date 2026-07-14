@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Alien Landscape Lab</title>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <!-- Heads-up readout -->
+    <div id="hud">
+      <span>FPS <span id="hud-fps" class="hud-value hud-fps">—</span></span>
+      <span>SEED <span id="hud-seed" class="hud-value">—</span></span>
+      <span id="hud-preset" class="hud-value">—</span>
+    </div>
+
+    <!-- Fatal error overlay (shown only when WebGPU cannot start) -->
+    <div id="error-overlay" hidden>
+      <div class="error-card">
+        <h1>⚠ WebGPU could not start</h1>
+        <p id="error-message"></p>
+        <pre id="error-detail"></pre>
+        <p class="error-hint">
+          Try the latest Chrome or Edge (desktop). WebGPU also needs a working GPU
+          and, in some browsers, must be enabled via <code>chrome://flags</code>.
+        </p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
