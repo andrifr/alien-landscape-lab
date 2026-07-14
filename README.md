@@ -1,5 +1,7 @@
 # Alien Landscape Lab
 
+**▶ Live demo: https://andrifr.github.io/alien-landscape-lab/**
+
 A visually-impressive, procedurally-generated **alien landscape rendered entirely on the GPU** with raw **WebGPU** + **WGSL** — no Three.js, no Babylon, no WebGL, no engine. The whole planet (terrain, sky, sun, stars, atmosphere, reflective liquid, glowing minerals) is computed mathematically in a single fragment shader by ray-marching a procedural height field.
 
 ## Running
